@@ -11,7 +11,8 @@ Basetude, çalan müziğe göre yaşayan bir masaüstü uygulaması. Duvar kâğ
 | | |
 |---|---|
 | ![Neon Tokyo teması](resimler/tokyo.jpg) | ![Kutup ışığı teması](resimler/kutup-isigi.jpg) |
-| ![Suluboya teması](resimler/suluboya.jpg) | ![Boyalı ova teması](resimler/boyali-ova.jpg) |
+| ![Vitray teması](resimler/vitray.jpg) | ![Boyalı ova teması](resimler/boyali-ova.jpg) |
+| ![Karakalem teması](resimler/karakalem.jpg) | ![Suluboya teması](resimler/suluboya.jpg) |
 
 ## Neler var
 - **26 tema:** piksel Tokyo, karakalem, suluboya, vitray, ebru ve daha fazlası. Hepsi müziğe tepki verir.
