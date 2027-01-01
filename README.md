@@ -1,49 +1,45 @@
-<p align="center"><img src="resimler/giris.webp" width="100%" alt="Dreamoss açılışı: ses dalgaları bir orkanın şeritlerine dönüşüyor"></p>
+<img src="resimler/simge.png" width="88" alt="Dreamoss">
 
-<p align="center"><b>Masaüstün müzikle yaşasın.</b><br><a href="README.en.md">English</a></p>
+# Dreamoss
 
-<p align="center"><a href="https://github.com/kaanxy/basetude/releases/latest"><b>Dreamoss'u indir</b></a> · Windows 10 ve 11 · ücretsiz</p>
+Windows masaüstünü çalan şarkıya göre değiştiren bir duvar kâğıdı uygulaması. Simgelerin arkasında durur, istersen normal pencerede de açılır.
 
-Dreamoss, çalan şarkıya göre hareket eden bir masaüstü uygulaması. Simgelerinin arkasında duvar kâğıdı olarak ya da normal bir pencerede çalışır.
+[İndir](https://github.com/kaanxy/dreamoss/releases/latest) · [English](README.en.md)
 
-> Eski adı Basetude. Zaten kullanıyorsan yeniden kurman gerekmez: uygulama kendini günceller, ayarların ve notların yerinde kalır.
+![Çayır teması: ağaca yaslanmış bir şövalye, bas vurunca çayırdan rüzgâr geçiyor](resimler/cayir.webp)
 
-| | |
-|---|---|
-| ![Çayır](resimler/cayir.jpg) | ![Tokyo](resimler/tokyo.jpg) |
-| ![Yörünge](resimler/yorunge.jpg) | ![Asfalt](resimler/asfalt.jpg) |
-| ![Karakalem](resimler/karakalem.jpg) | ![Zeplin](resimler/zeplin.jpg) |
-| ![Ova](resimler/ova.jpg) | ![Suluboya](resimler/suluboya.jpg) |
+Bu Çayır. Bas vurunca otların arasından rüzgâr geçiyor, hava kendi kendine dönüyor, kar yağarsa şövalyenin zırhında birikiyor. Şu an bunun gibi 30 tema var ve hepsi sesi dinliyor.
 
-## Neler var
-- **30 tema:** ağaca yaslanmış bir şövalye, yağmurlu Tokyo, gece yolunda bir chopper, kapağını kara kalemle çizen bir kâğıt. Hepsi müziğe tepki verir.
-- **Şarkı sözleri:** şarkıyla birlikte akar, bir satıra tıklayınca şarkı oraya gider. 12 söz tasarımı var.
-- **Renkler albüm kapağından:** her şarkıda masaüstünün havası değişir.
-- **Ada:** ekranın üstünden iner, çalan şarkıyı ve son kullandığın uygulamaları gösterir.
-- **Player, ekolayzır, saat ve not defteri:** yerlerini ve görünüşlerini sen seçersin.
-- **Kayıtlı görünümler:** beğendiğin düzeni bir isimle sakla, tek tıkla geri getir.
-- **İki monitör:** hangi ekranda duracağını sen seçersin.
+![Tokyo teması, üstünde akan şarkı sözleri](resimler/tokyo.jpg)
 
-![Ayarlar penceresi](resimler/ayarlar.jpg)
+Spotify'dan bir şey aç, sözler kendiliğinden gelir. Sevdiğin satıra tıklarsan şarkı oraya atlar. Yazı tasarımını da seçebiliyorsun, aynı şarkı şöyle de durabilir:
+
+<p><img src="resimler/ufuk.jpg" width="49%" alt="Ufuk teması, italik sözler"> <img src="resimler/zeplin.jpg" width="49%" alt="Zeplin teması, afiş gibi büyük sözler"></p>
+
+Renklerin çoğu albüm kapağından geliyor. Bazı temalar işi ileri götürüyor: Karakalem, çalan albümün kapağını şarkı boyunca çiziyor. Şarkı bitince resim de bitiyor.
+
+![Karakalem teması, kapaktaki orkayı çiziyor](resimler/karakalem.jpg)
+
+Müzik yokken sadece bir saat duruyor. Dokunmak istemezsen hiçbir ayar yapman gerekmez, istersen de player'ın yerinden yağmurun şiddetine kadar çoğu şey değişiyor.
+
+<p><img src="resimler/yorunge.jpg" width="49%" alt="Yörünge teması, Satürn ve saat"> <img src="resimler/asfalt.jpg" width="49%" alt="Asfalt teması, gün batımında chopper"></p>
 
 ## Kurulum
-1. [Son sürümün sayfasından](https://github.com/kaanxy/basetude/releases/latest) zip dosyasını indir, bir klasöre çıkar.
-2. Klasördeki `Basetude.exe` dosyasını aç. Dosya eski adını koruyor, böylece eski sürümler sorunsuz güncelleniyor.
-3. Windows "bilinmeyen yayıncı" derse **Ek bilgi**, sonra **Yine de çalıştır** de.
 
-Sonraki sürümleri uygulama kendisi haber verir ve kurar.
+Son sürümün zip dosyasını indirip bir klasöre çıkar, içindeki `Basetude.exe`'yi aç. Windows "bilinmeyen yayıncı" diye uyarırsa "Ek bilgi", sonra "Yine de çalıştır" de. Programın imzası yok, uyarı ondan.
 
-## Gerekenler
-- Windows 10 ya da 11 (64 bit)
-- Microsoft Edge WebView2. Çoğu bilgisayarda hazır gelir, yoksa uygulama indirmeyi önerir.
-- Spotify ya da çaldığı şarkıyı Windows'a bildiren başka bir uygulama
+Windows 10 ya da 11 (64 bit) ister. WebView2 çoğu bilgisayarda zaten var, yoksa uygulama söyler. Yeni sürüm çıkınca da kendi haber verir.
 
-## Gizlilik
-Hesap açman gerekmez. Ayarların ve notların bilgisayarında kalır. Uygulama yalnızca şunlara bağlanır:
-- **lrclib.net:** söz bulmak için çalan şarkının bilgilerini gönderir.
-- **Apple ve Deezer:** yalnızca Ebru temasında, kapağın net hâlini bulmak için şarkı ve sanatçı adını gönderir. Ayarlardan kapatılabilir.
-- **GitHub:** yeni sürüm var mı diye bakar. Ayarlardan kapatılabilir.
+## İnternete ne gönderiyor
 
-<p align="center"><img src="resimler/renkler.png" width="100%" alt="Dreamoss logosunun on iki rengi"></p>
+Hesap yok, ayarların ve notların bilgisayarında kalıyor. Söz aramak için lrclib.net'e çalan şarkının bilgisi gidiyor. Ebru teması net kapak bulmak için şarkı ve sanatçı adını Apple'a ve Deezer'a soruyor. Bir de yeni sürüm var mı diye GitHub'a bakıyor. Ebru ve GitHub kısmını ayarlardan kapatabilirsin.
 
-© 2026-2027 Dreamoss. Tüm hakları saklıdır.
+## Basetude'ye ne oldu
+
+Aynı uygulama, adı değişti. Kullanıyorsan bir şey yapman gerekmez, güncellenince ayarların yerinde kalır. Programın dosya adı bu yüzden hâlâ `Basetude.exe`. Yeni açılış da bu:
+
+![Dreamoss açılışı: ses dalgaları bir orkanın şeritlerine dönüşüyor](resimler/giris.webp)
+
+Hata bulursan ya da aklında tema varsa [Issues](https://github.com/kaanxy/dreamoss/issues) kısmına yaz.
+
+© 2027 Dreamoss

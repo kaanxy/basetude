@@ -1,49 +1,45 @@
-<p align="center"><img src="resimler/giris.webp" width="100%" alt="Dreamoss intro: sound waves turn into the stripes of an orca"></p>
+<img src="resimler/simge.png" width="88" alt="Dreamoss">
 
-<p align="center"><b>Your desktop, alive.</b><br><a href="README.md">Türkçe</a></p>
+# Dreamoss
 
-<p align="center"><a href="https://github.com/kaanxy/basetude/releases/latest"><b>Download Dreamoss</b></a> · Windows 10 and 11 · free</p>
+A wallpaper app for Windows that changes with the song you're playing. It sits behind your icons, or opens in a normal window if you prefer.
 
-Dreamoss is a desktop app that moves with whatever you're playing. It runs behind your icons as a wallpaper, or in a normal window.
+[Download](https://github.com/kaanxy/dreamoss/releases/latest) · [Türkçe](README.md)
 
-> Formerly Basetude. If you already use it, there's nothing to reinstall: the app updates itself and keeps your settings and notes.
+![The Meadow theme: a knight leaning on a tree, wind crossing the field on the bass](resimler/cayir.webp)
 
-| | |
-|---|---|
-| ![Meadow](resimler/cayir.jpg) | ![Tokyo](resimler/tokyo.jpg) |
-| ![Orbit](resimler/yorunge.jpg) | ![Asphalt](resimler/asfalt.jpg) |
-| ![Pencil sketch](resimler/karakalem.jpg) | ![Zeppelin](resimler/zeplin.jpg) |
-| ![Plain](resimler/ova.jpg) | ![Watercolor](resimler/suluboya.jpg) |
+This one is Meadow. Wind crosses the grass when the bass hits, the weather turns on its own, and if it snows, it piles up on the knight's armor. There are 30 themes like this and all of them listen to the sound.
 
-## What's inside
-- **30 themes:** a knight asleep against a tree, rainy Tokyo, a chopper on a night road, a page that sketches your album cover. All of them react to the music.
-- **Lyrics:** they flow with the song, and clicking a line jumps to it. There are 12 lyric designs.
-- **Colors from the album cover:** your desktop changes mood with every song.
-- **The island:** drops down from the top of the screen with the current song and your recent apps.
-- **Player, equalizer, clock and notes:** you choose where they sit and how they look.
-- **Saved looks:** name a layout you like and bring it back with one click.
-- **Two monitors:** you pick which screen it lives on.
+![The Tokyo theme with lyrics on top](resimler/tokyo.jpg)
 
-![Settings window](resimler/ayarlar.jpg)
+Play something on Spotify and the lyrics show up by themselves. Click a line you like and the song jumps there. You can also pick the lettering, so the same song can look like this:
 
-## Install
-1. Download the zip from the [latest release](https://github.com/kaanxy/basetude/releases/latest) and extract it to a folder.
-2. Open `Basetude.exe` in that folder. The file keeps its old name so that older versions can update smoothly.
-3. If Windows warns about an unknown publisher, choose **More info**, then **Run anyway**.
+<p><img src="resimler/ufuk.jpg" width="49%" alt="The Horizon theme with italic lyrics"> <img src="resimler/zeplin.jpg" width="49%" alt="The Zeppelin theme with poster-sized lyrics"></p>
 
-The app tells you about new versions and installs them itself.
+Most of the color comes from the album cover. Some themes go further: Pencil sketch draws the cover of whatever is playing, and finishes the drawing when the song ends.
 
-## Requirements
-- Windows 10 or 11 (64-bit)
-- Microsoft Edge WebView2. Most PCs already have it; if not, the app offers to download it.
-- Spotify, or any other app that reports its current song to Windows
+![The Pencil sketch theme drawing an orca from the cover](resimler/karakalem.jpg)
 
-## Privacy
-No account needed. Your settings and notes stay on your computer. The app only connects to:
-- **lrclib.net:** sends the current song's details to find lyrics.
-- **Apple and Deezer:** in the Ebru theme only, sends the song and artist name to find a sharper cover. You can turn this off in settings.
-- **GitHub:** checks for new versions. You can turn this off in settings.
+When nothing is playing, you just get a clock. You can leave every setting alone, or change most things, from where the player sits to how hard it rains.
 
-<p align="center"><img src="resimler/renkler.png" width="100%" alt="The Dreamoss logo in twelve colors"></p>
+<p><img src="resimler/yorunge.jpg" width="49%" alt="The Orbit theme, Saturn and a clock"> <img src="resimler/asfalt.jpg" width="49%" alt="The Asphalt theme, a chopper at sunset"></p>
 
-© 2026-2027 Dreamoss. All rights reserved.
+## Installing
+
+Download the zip from the latest release, extract it to a folder and open `Basetude.exe`. If Windows warns about an unknown publisher, choose "More info", then "Run anyway". The program isn't signed, which is why it asks.
+
+It needs Windows 10 or 11 (64-bit). Most PCs already have WebView2; the app will tell you if yours doesn't. It also lets you know when there's a new version.
+
+## What it sends
+
+There's no account, and your settings and notes stay on your computer. To look up lyrics, it sends the current song's details to lrclib.net. The Ebru theme asks Apple and Deezer for a sharper cover, using the song and artist name. It also checks GitHub for new versions. You can turn the last two off in settings.
+
+## What happened to Basetude
+
+Same app, new name. If you already use it, you don't need to do anything, and your settings stay put when it updates. That's also why the program file is still called `Basetude.exe`. This is the new intro:
+
+![The Dreamoss intro: sound waves turn into the stripes of an orca](resimler/giris.webp)
+
+Found a bug, or have an idea for a theme? Write it in [Issues](https://github.com/kaanxy/dreamoss/issues).
+
+© 2027 Dreamoss
