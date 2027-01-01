@@ -4,7 +4,7 @@
 
 Windows masaüstünü çalan şarkıya göre değiştiren bir duvar kâğıdı uygulaması. Simgelerin arkasında durur, istersen normal pencerede de açılır.
 
-[İndir](https://github.com/kaanxy/basetude/releases/latest) · [English](README.en.md)
+[İndir](https://github.com/kaanxy/dreamoss/releases/latest) · [English](README.en.md)
 
 ![Çayır teması: ağaca yaslanmış bir şövalye, bas vurunca çayırdan rüzgâr geçiyor](resimler/cayir.webp)
 
@@ -40,6 +40,6 @@ Aynı uygulama, adı değişti. Kullanıyorsan bir şey yapman gerekmez, güncel
 
 ![Dreamoss açılışı: ses dalgaları bir orkanın şeritlerine dönüşüyor](resimler/giris.webp)
 
-Hata bulursan ya da aklında tema varsa [Issues](https://github.com/kaanxy/basetude/issues) kısmına yaz.
+Hata bulursan ya da aklında tema varsa [Issues](https://github.com/kaanxy/dreamoss/issues) kısmına yaz.
 
 © 2027 Dreamoss

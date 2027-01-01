@@ -4,7 +4,7 @@
 
 A wallpaper app for Windows that changes with the song you're playing. It sits behind your icons, or opens in a normal window if you prefer.
 
-[Download](https://github.com/kaanxy/basetude/releases/latest) · [Türkçe](README.md)
+[Download](https://github.com/kaanxy/dreamoss/releases/latest) · [Türkçe](README.md)
 
 ![The Meadow theme: a knight leaning on a tree, wind crossing the field on the bass](resimler/cayir.webp)
 
@@ -40,6 +40,6 @@ Same app, new name. If you already use it, you don't need to do anything, and yo
 
 ![The Dreamoss intro: sound waves turn into the stripes of an orca](resimler/giris.webp)
 
-Found a bug, or have an idea for a theme? Write it in [Issues](https://github.com/kaanxy/basetude/issues).
+Found a bug, or have an idea for a theme? Write it in [Issues](https://github.com/kaanxy/dreamoss/issues).
 
 © 2027 Dreamoss
