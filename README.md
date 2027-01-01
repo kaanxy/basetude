@@ -10,11 +10,11 @@ Windows masaüstünü çalan şarkıya göre değiştiren bir duvar kâğıdı u
 
 Bu Çayır. Bas vurunca otların arasından rüzgâr geçiyor, hava kendi kendine dönüyor, kar yağarsa şövalyenin zırhında birikiyor. Şu an bunun gibi 30 tema var ve hepsi sesi dinliyor.
 
-![Tokyo teması, üstünde akan şarkı sözleri](resimler/tokyo.jpg)
+![Ufuk teması: albüm kapağı denizden doğan ay olmuş, yanında şarkı sözleri](resimler/ufuk.jpg)
 
 Spotify'dan bir şey aç, sözler kendiliğinden gelir. Sevdiğin satıra tıklarsan şarkı oraya atlar. Yazı tasarımını da seçebiliyorsun, aynı şarkı şöyle de durabilir:
 
-<p><img src="resimler/ufuk.jpg" width="49%" alt="Ufuk teması, italik sözler"> <img src="resimler/zeplin.jpg" width="49%" alt="Zeplin teması, afiş gibi büyük sözler"></p>
+<p><img src="resimler/tokyo.jpg" width="49%" alt="Tokyo teması, kapak tabelada, sözler solda"> <img src="resimler/zeplin.jpg" width="49%" alt="Zeplin teması, afiş gibi büyük sözler"></p>
 
 Renklerin çoğu albüm kapağından geliyor. Bazı temalar işi ileri götürüyor: Karakalem, çalan albümün kapağını şarkı boyunca çiziyor. Şarkı bitince resim de bitiyor.
 

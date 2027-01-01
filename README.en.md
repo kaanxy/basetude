@@ -10,11 +10,11 @@ A wallpaper app for Windows that changes with the song you're playing. It sits b
 
 This one is Meadow. Wind crosses the grass when the bass hits, the weather turns on its own, and if it snows, it piles up on the knight's armor. There are 30 themes like this and all of them listen to the sound.
 
-![The Tokyo theme with lyrics on top](resimler/tokyo.jpg)
+![The Horizon theme: the album cover is a moon rising from the sea, with lyrics beside it](resimler/ufuk.jpg)
 
 Play something on Spotify and the lyrics show up by themselves. Click a line you like and the song jumps there. You can also pick the lettering, so the same song can look like this:
 
-<p><img src="resimler/ufuk.jpg" width="49%" alt="The Horizon theme with italic lyrics"> <img src="resimler/zeplin.jpg" width="49%" alt="The Zeppelin theme with poster-sized lyrics"></p>
+<p><img src="resimler/tokyo.jpg" width="49%" alt="The Tokyo theme, the cover on a billboard and lyrics on the left"> <img src="resimler/zeplin.jpg" width="49%" alt="The Zeppelin theme with poster-sized lyrics"></p>
 
 Most of the color comes from the album cover. Some themes go further: Pencil draws the cover of whatever is playing, and finishes the drawing when the song ends.
 
