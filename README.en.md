@@ -4,7 +4,7 @@
 
 A wallpaper app for Windows that changes with the song you're playing. It sits behind your icons, or opens in a normal window if you prefer.
 
-[Download](https://github.com/kaanxy/dreamoss/releases/latest) · [Türkçe](README.md)
+[Download](https://github.com/kaanxy/dreamoss/releases/latest/download/Dreamoss.zip) · [Türkçe](README.md)
 
 ![The Meadow theme: a knight leaning on a tree, wind crossing the field on the bass](resimler/cayir.webp)
 
@@ -26,7 +26,7 @@ When nothing is playing, you just get a clock. You can leave every setting alone
 
 ## Installing
 
-Download the zip from the latest release, extract it to a folder and open `Basetude.exe`. If Windows warns about an unknown publisher, choose "More info", then "Run anyway". The program isn't signed, which is why it asks.
+Download [Dreamoss.zip](https://github.com/kaanxy/dreamoss/releases/latest/download/Dreamoss.zip), extract it to a folder and open `Dreamoss.exe`. If Windows warns about an unknown publisher, choose "More info", then "Run anyway". The program isn't signed, which is why it asks.
 
 It needs Windows 10 or 11 (64-bit). Most PCs already have WebView2; the app will tell you if yours doesn't. It also lets you know when there's a new version.
 
@@ -36,7 +36,7 @@ There's no account, and your settings and notes stay on your computer. To look u
 
 ## What happened to Basetude
 
-Same app, new name. If you already use it, you don't need to do anything, and your settings stay put when it updates. That's also why the program file is still called `Basetude.exe`. This is the new intro:
+Same app, new name. If you already use it, you don't need to do anything, your settings stay put when it updates, and your shortcuts switch to the new name. This is the new intro:
 
 ![The Dreamoss intro: sound waves turn into the stripes of an orca](resimler/giris.webp)
 

@@ -4,7 +4,7 @@
 
 Windows masaüstünü çalan şarkıya göre değiştiren bir duvar kâğıdı uygulaması. Simgelerin arkasında durur, istersen normal pencerede de açılır.
 
-[İndir](https://github.com/kaanxy/dreamoss/releases/latest) · [English](README.en.md)
+[İndir](https://github.com/kaanxy/dreamoss/releases/latest/download/Dreamoss.zip) · [English](README.en.md)
 
 ![Çayır teması: ağaca yaslanmış bir şövalye, bas vurunca çayırdan rüzgâr geçiyor](resimler/cayir.webp)
 
@@ -26,7 +26,7 @@ Müzik yokken sadece bir saat duruyor. Dokunmak istemezsen hiçbir ayar yapman g
 
 ## Kurulum
 
-Son sürümün zip dosyasını indirip bir klasöre çıkar, içindeki `Basetude.exe`'yi aç. Windows "bilinmeyen yayıncı" diye uyarırsa "Ek bilgi", sonra "Yine de çalıştır" de. Programın imzası yok, uyarı ondan.
+[Dreamoss.zip](https://github.com/kaanxy/dreamoss/releases/latest/download/Dreamoss.zip) dosyasını indirip bir klasöre çıkar, içindeki `Dreamoss.exe`'yi aç. Windows "bilinmeyen yayıncı" diye uyarırsa "Ek bilgi", sonra "Yine de çalıştır" de. Programın imzası yok, uyarı ondan.
 
 Windows 10 ya da 11 (64 bit) ister. WebView2 çoğu bilgisayarda zaten var, yoksa uygulama söyler. Yeni sürüm çıkınca da kendi haber verir.
 
@@ -36,7 +36,7 @@ Hesap yok, ayarların ve notların bilgisayarında kalıyor. Söz aramak için l
 
 ## Basetude'ye ne oldu
 
-Aynı uygulama, adı değişti. Kullanıyorsan bir şey yapman gerekmez, güncellenince ayarların yerinde kalır. Programın dosya adı bu yüzden hâlâ `Basetude.exe`. Yeni açılış da bu:
+Aynı uygulama, adı değişti. Kullanıyorsan bir şey yapman gerekmez, güncellenince ayarların yerinde kalır, kısayolların da yeni ada döner. Yeni açılış da bu:
 
 ![Dreamoss açılışı: ses dalgaları bir orkanın şeritlerine dönüşüyor](resimler/giris.webp)
 
